@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded", () => { document.querySelectorAll('input[type="date"]').forEach(input => { const today = new Date(); const local = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10); input.min = local; }); });

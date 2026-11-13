@@ -1,0 +1,11 @@
+(() => {
+ const header=document.getElementById("site-header"), footer=document.getElementById("site-footer");
+ const links=[["index.html","Home","home"],["about.html","About Us","about"],["services.html","Services","services"],["how-it-works.html","How It Works","how"],["faqs.html","FAQs","faqs"],["contact.html","Contact","contact"]];
+ const logo='../image/logo.png';
+ if(header){
+  const active=document.body.dataset.page;
+  header.innerHTML=`<header class="site-header"><div class="container nav-wrap"><a class="brand brand-image" href="index.html"><img src="image/logo.png" alt="Uma Home Health Care"></a><button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links" id="nav-links">${links.map(([href,label,key])=>`<a href="${href}" class="${active===key?'active':''}">${label}</a>`).join("")}<a class="nav-cta" href="contact.html">Enquire Now</a></nav></div></header>`;
+  const btn=document.getElementById("menu-toggle"),nav=document.getElementById("nav-links");btn?.addEventListener("click",()=>{const open=nav.classList.toggle("open");btn.setAttribute("aria-expanded",String(open));});
+ }
+ if(footer){footer.innerHTML=`<footer class="site-footer"><div class="container"><div class="footer-grid"><div><img class="footer-logo" src="image/logo.png" alt="Uma Home Health Care"><p>Care, Comfort, Always With You.<br>आपके अपनों की देखभाल, हमारी ज़िम्मेदारी।</p></div><div><h4>Quick Links</h4><div class="footer-links">${links.map(([href,label])=>`<a href="${href}">${label}</a>`).join("")}</div></div><div><h4>Contact</h4><div class="footer-links"><a href="tel:9691551267">9691551267</a><a href="tel:7566833705">7566833705</a><a href="https://wa.me/919691551267" target="_blank" rel="noopener">WhatsApp</a><span>Indra Gandhi Nagar, Sector 2, Ghati Karoli, Jagatpura, Jaipur, Rajasthan 302017</span><a href="admin/login.html">Admin Login</a></div></div></div><div class="copyright">© ${new Date().getFullYear()} Uma Home Health Care. All rights reserved.</div></div></footer>`;}
+})();

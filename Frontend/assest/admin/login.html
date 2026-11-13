@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin Login | Uma Home Health Care</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body class="admin-body">
+    <main class="admin-login-wrap"><a class="admin-brand admin-brand-image" href="../index.html"><img
+                src="../image/logo.png" alt="Uma Home Health Care"></a>
+        <form id="admin-login-form" class="form-card admin-login-card"><span class="eyebrow">AUTHORISED ACCESS
+                ONLY</span>
+            <h1>Admin Login</h1>
+            <p class="form-intro">Sign in to manage customer enquiries.</p><label for="email">Admin email</label><input
+                id="email" name="email" type="email" autocomplete="username" required><label
+                for="password">Password</label><input id="password" name="password" type="password"
+                autocomplete="current-password" required><button class="btn btn-primary btn-full" type="submit">Sign In
+                →</button>
+            <p id="login-message" class="form-message" role="status" aria-live="polite"></p><a class="back-link"
+                href="../index.html">← Back to website</a>
+        </form>
+        <p class="admin-footnote">This area is for authorised business administrators only.</p>
+    </main>
+    <script src="../js/api.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact Us | Uma Home Health Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="contact">
+    <div id="site-header"></div>
+    <main>
+        <section class="page-hero">
+            <div class="container"><span class="eyebrow">CONTACT US</span>
+                <h1>Let's understand how we can help.</h1>
+                <p>Call, message us on WhatsApp or send a care enquiry.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2>We're here to listen.</h2>
+                    <p>Share your basic details and care requirement. Our team can contact you to discuss the next
+                        steps.</p>
+                    <div class="contact-line"><span>Phone</span><a href="tel:9691551267">9691551267</a></div>
+                    <div class="contact-line"><span>Alternate phone</span><a href="tel:7566833705">7566833705</a></div>
+                    <div class="contact-line"><span>Location</span>
+                        <p>Indra Gandhi Nagar, Sector 2, Ghati Karoli, Jagatpura, Jaipur, Rajasthan 302017.</p>
+                    </div><a class="btn btn-whatsapp" href="https://wa.me/919691551267" target="_blank"
+                        rel="noopener">Chat on WhatsApp ↗</a>
+                </div>
+                <form id="enquiry-form" class="form-card">
+                    <h2>Send an Enquiry</h2>
+                    <p class="form-intro">All fields marked * are required. No registration or login is needed.</p>
+                    <label for="name">Your name *</label><input id="name" name="name" autocomplete="name"
+                        maxlength="100" required><label for="phone">Phone number *</label><input id="phone" name="phone"
+                        type="tel" inputmode="numeric" autocomplete="tel" pattern="[0-9]{10}" maxlength="10"
+                        placeholder="10-digit mobile number" required><label for="service">Service required
+                        *</label><select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option>Elderly Care at Home</option>
+                        <option>Patient Care at Home</option>
+                        <option>Baby Care at Home</option>
+                        <option>Post-Hospital Care at Home</option>
+                        <option>Other / Not sure</option>
+                    </select><label for="location">Care location / area *</label><input id="location" name="location"
+                        maxlength="180" required><label for="startDate">Preferred start date <span
+                            class="muted">(optional)</span></label><input id="startDate" name="preferred_start_date"
+                        type="date"><label for="message">Message / requirements *</label><textarea id="message"
+                        name="message" rows="4" maxlength="1500"
+                        placeholder="Briefly describe the support you are looking for." required></textarea><label
+                        class="consent"><input type="checkbox" name="consent" required><span>I agree that Uma Home
+                            Health Care may use these details to respond to my enquiry. *</span></label><button
+                        class="btn btn-primary btn-full" type="submit">Submit Enquiry →</button>
+                    <p id="form-message" class="form-message" role="status" aria-live="polite"></p><small
+                        class="privacy-hint">Please do not include medical reports, passwords or unnecessary sensitive
+                        medical information in this form.</small>
+                </form>
+            </div>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/api.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

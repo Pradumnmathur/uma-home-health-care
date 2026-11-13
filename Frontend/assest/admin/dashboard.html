@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Enquiry Dashboard | Uma Home Health Care</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body class="admin-body">
+    <header class="admin-topbar"><a class="admin-brand" href="../index.html">Uma <span>Admin</span></a><button
+            id="logout-btn" class="btn btn-outline btn-small">Log out</button></header>
+    <main class="admin-main">
+        <div class="admin-heading">
+            <div><span class="eyebrow">ADMINISTRATION</span>
+                <h1>Enquiry Dashboard</h1>
+                <p>Review and manage customer enquiries.</p>
+            </div><button id="refresh-btn" class="btn btn-primary btn-small">Refresh ↻</button>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card"><span>Total enquiries</span><strong id="total-count">—</strong></div>
+            <div class="stat-card"><span>New</span><strong id="new-count">—</strong></div>
+            <div class="stat-card"><span>In discussion</span><strong id="discussion-count">—</strong></div>
+            <div class="stat-card"><span>Converted</span><strong id="converted-count">—</strong></div>
+        </div>
+        <section class="table-card">
+            <div class="table-toolbar">
+                <h2>Customer enquiries</h2><select id="status-filter" aria-label="Filter by status">
+                    <option value="">All statuses</option>
+                    <option>New</option>
+                    <option>Contacted</option>
+                    <option>In Discussion</option>
+                    <option>Converted</option>
+                    <option>Closed</option>
+                </select>
+            </div>
+            <p id="dashboard-message" class="form-message" role="status"></p>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Service</th>
+                            <th>Date received</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="enquiry-rows">
+                        <tr>
+                            <td colspan="6">Loading enquiries…</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="../js/api.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+
+</html>

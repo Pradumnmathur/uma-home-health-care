@@ -1,0 +1,172 @@
+@media(max-width:900px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .hero-grid {
+        gap: 20px
+    }
+
+    .split {
+        gap: 30px
+    }
+
+    .nav-links {
+        gap: 14px
+    }
+
+    .contact-grid {
+        gap: 28px
+    }
+}
+
+@media(max-width:700px) {
+    .container {
+        width: min(100% - 30px, 560px)
+    }
+
+    .site-header {
+        height: 70px
+    }
+
+    .menu-toggle {
+        display: block
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 69px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 18px 22px 22px;
+        box-shadow: 0 15px 25px #143f3018;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 13px
+    }
+
+    .nav-links.open {
+        display: flex
+    }
+
+    .nav-cta {
+        text-align: center
+    }
+
+    .hero {
+        padding: 52px 0 45px
+    }
+
+    .hero-grid,
+    .split,
+    .contact-grid {
+        grid-template-columns: 1fr
+    }
+
+    .hero-art {
+        min-height: 290px
+    }
+
+    .art-circle {
+        width: 260px
+    }
+
+    .hero h1 {
+        font-size: 43px
+    }
+
+    .trust-items {
+        flex-direction: column;
+        align-items: center
+    }
+
+    .section {
+        padding: 58px 0
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr
+    }
+
+    .service-card p {
+        min-height: 0
+    }
+
+    .quote-panel {
+        min-height: 220px
+    }
+
+    .cta-inner {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px
+    }
+
+    .page-hero {
+        padding: 48px 0
+    }
+
+    .page-hero h1 {
+        font-size: 38px
+    }
+
+    .form-card {
+        padding: 22px 18px
+    }
+
+    .service-detail {
+        gap: 15px
+    }
+
+    .steps article {
+        gap: 15px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    *,
+    *:before,
+    *:after {
+        transition: none !important
+    }
+}
+
+@media(max-width:700px) {
+    .brand-image {
+        max-width: 175px;
+        height: 58px
+    }
+
+    .brand-image img {
+        height: 53px
+    }
+
+    .hero-photo,
+    .hero-photo img {
+        min-height: 230px;
+        max-height: 300px
+    }
+
+    .service-photo {
+        height: 190px
+    }
+
+    .detail-photo {
+        width: 100%;
+        height: 190px
+    }
+
+    .service-detail {
+        flex-direction: column
+    }
+}

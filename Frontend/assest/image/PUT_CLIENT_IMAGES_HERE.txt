@@ -1,0 +1,2 @@
+Place approved image assets here if available. Current pages use CSS illustration/colour blocks, so no broken image paths occur.
+Suggested future assets: hero-banner.jpg, elderly-care.jpg, patient-care.jpg, baby-care.jpg
