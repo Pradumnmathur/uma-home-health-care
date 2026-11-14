@@ -81,11 +81,6 @@ The backend also adds the enquiry consent columns when initializing the database
 
 The PostgreSQL user must have permission to create and modify the required tables.
 
-
-The backend also adds the enquiry consent columns when initializing the database.
-
-The PostgreSQL user must have permission to create and modify the required tables.
-
 ---
 
 ## 4. Environment Configuration
