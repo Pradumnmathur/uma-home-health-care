@@ -142,20 +142,50 @@ app.use((err, req, res, next) => {
   });
 });
 
+let server;
+let isShuttingDown = false;
+
+async function shutdown(signal) {
+  if (isShuttingDown) return;
+
+  isShuttingDown = true;
+  console.log(`${signal} received. Shutting down gracefully...`);
+
+  if (!server) {
+    await pool.end();
+    process.exit(0);
+    return;
+  }
+
+  server.close(async error => {
+    if (error) {
+      console.error('Error closing HTTP server:', error);
+    }
+
+    try {
+      await pool.end();
+      console.log('Database connections closed.');
+      process.exit(error ? 1 : 0);
+    } catch (dbError) {
+      console.error('Error closing database pool:', dbError);
+      process.exit(1);
+    }
+  });
+}
+
+process.on('SIGTERM', () => shutdown('SIGTERM'));
+process.on('SIGINT', () => shutdown('SIGINT'));
+
 initializeDatabase()
   .then(() => {
-    app.listen(config.port, () => {
+    server = app.listen(config.port, () => {
       console.log(
         `Uma Home Health Care API running on http://localhost:${config.port}`
       );
     });
   })
-  .catch(error => {
+  .catch(async error => {
     console.error('Backend startup failed:', error);
+    await pool.end();
     process.exit(1);
   });
-
-process.on('SIGTERM', async () => {
-  await pool.end();
-  process.exit(0);
-});
