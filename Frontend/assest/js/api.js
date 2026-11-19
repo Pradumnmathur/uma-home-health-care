@@ -1,5 +1,5 @@
 /* Update API_BASE when the Express backend is deployed to its final URL. */
-window.API_BASE = "http://127.0.0.1:5000/api";
+window.API_BASE = "/api/api";
 window.apiRequest = async function (path, options = {}) {
   const config = {
     method: options.method || "GET", credentials: "include",
