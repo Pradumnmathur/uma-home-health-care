@@ -9,7 +9,7 @@ const poolOptions = config.databaseUrl
   : config.pg;
 
 if (config.dbSsl) {
-  const caPath = path.resolve(__dirname, '../../prod-ca-2021.crt');
+  const caPath = path.resolve(__dirname, '../prod-ca-2021.crt');
 
   poolOptions.ssl = {
     rejectUnauthorized: true,
